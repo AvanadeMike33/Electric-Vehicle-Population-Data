@@ -1,7 +1,5 @@
 # Electric Vehicle Type Classification
 
-## Machine Learning Foundations | Project 3
-
 **Author:** Michele Giammarini
 
 ## Project Overview
